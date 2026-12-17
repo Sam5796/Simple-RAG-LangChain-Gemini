@@ -55,6 +55,7 @@ pip install -r requirements.txt
 jupyter notebook simple_rag.ipynb
 ```
 
+
 1. Put a text-based PDF in the folder and set `PDF_PATH` in the notebook. The PDF used for testing isn't included.
 2. Run the cells in order and enter your Gemini API key when asked. The key is never saved in the notebook.
 3. Change the test questions to suit your own PDF.
@@ -65,9 +66,6 @@ jupyter notebook simple_rag.ipynb
 - The index is rebuilt on every run.
 - The threshold was checked on one document and may need adjusting for others.
 
-## Next version
-
-[PDF RAG Q&A Assistant](https://github.com/Sam5796/PDF-RAG-QA-Assistant) builds on this idea with a Streamlit app, PDF uploads, a Qdrant vector database and page citations.
 
 ## Author
 
